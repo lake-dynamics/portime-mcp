@@ -51,15 +51,15 @@ Clients that do not use OAuth can send a Portime personal access token (created 
 
 ## Tools
 
-The server exposes **36 tools** across these groups:
+The server exposes **31 tools** across these groups:
 
 | Group | What you can do |
 | --- | --- |
 | **Clients & sub-clients** | List, create, move, and delete clients and sub-clients |
 | **Projects** | List, create, and delete projects under a client |
-| **Tasks** | List, create, update, and archive tasks; add comments |
-| **Time entries** | Log, update, amend, and delete hours; get time summaries |
-| **Live timers** | Start, pause, resume, save, stop, or discard timers |
+| **Tasks** | List, create, and update tasks (including archive and unarchive); add comments |
+| **Time entries** | Log, update, and delete hours (including duration and description adjustments); get time summaries |
+| **Live timers** | Start, update (pause, resume, or discard), or stop timers (stopping saves a time entry) |
 | **Recaps** | List and review meeting recaps, transcripts, and suggested actions |
 | **Reports** | Generate custom PDF/Markdown client time reports |
 
