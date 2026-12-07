@@ -2,6 +2,7 @@
 
 [![Portime MCP connector](https://glama.ai/mcp/connectors/com.getportime/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.getportime/mcp)
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-com.getportime%2Fmcp-555)](https://registry.modelcontextprotocol.io/v0.1/servers/com.getportime%2Fmcp/versions/latest)
+[![M8ven Score](https://m8ven.ai/badge/mcp/lake-dynamics-portime-mcp-ajevkg?v=248d8149754467304761d899e2f6f8b0)](https://m8ven.ai/mcp/lake-dynamics-portime-mcp-ajevkg?s=readme)
 
 Official remote [Model Context Protocol](https://modelcontextprotocol.io/) server for [Portime](https://getportime.com). Connect Claude, Cursor, ChatGPT, or Grok with **OAuth 2.1 (PKCE + Dynamic Client Registration)** — no API key required — to track client time, manage tasks, run timers, and work with meeting recaps.
 
