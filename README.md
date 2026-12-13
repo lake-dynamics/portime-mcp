@@ -8,7 +8,7 @@ Official remote [Model Context Protocol](https://modelcontextprotocol.io/) serve
 
 - **Endpoint (Streamable HTTP):** `https://app.getportime.com/api/mcp`
 - **Docs:** [https://getportime.com/mcp](https://getportime.com/mcp)
-- **Official MCP Registry:** [`com.getportime/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/com.getportime%2Fmcp/versions/latest) (v1.0.1)
+- **Official MCP Registry:** [`com.getportime/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/com.getportime%2Fmcp/versions/latest) (v1.0.2)
 - **Publisher:** Lake Dynamics / DLake Software
 
 The Portime application itself is closed-source. This repository hosts the public MCP documentation and the `server.json` manifest used by the Official MCP Registry.
