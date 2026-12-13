@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.getportime/mcp",
   "title": "Portime",
-  "description": "Official Portime MCP (no API key): track client time, tasks, and recaps from Claude, Cursor or Grok.",
-  "version": "1.0.1",
+  "description": "Official Portime MCP: track client time, tasks, and recaps from ChatGPT, Claude, Cursor and Grok.",
+  "version": "1.0.2",
   "websiteUrl": "https://getportime.com/mcp",
   "icons": [
     {

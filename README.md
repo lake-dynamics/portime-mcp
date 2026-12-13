@@ -4,11 +4,11 @@
 [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-com.getportime%2Fmcp-555)](https://registry.modelcontextprotocol.io/v0.1/servers/com.getportime%2Fmcp/versions/latest)
 [![M8ven Score](https://m8ven.ai/badge/mcp/lake-dynamics-portime-mcp-ajevkg?v=248d8149754467304761d899e2f6f8b0)](https://m8ven.ai/mcp/lake-dynamics-portime-mcp-ajevkg?s=readme)
 
-Official remote [Model Context Protocol](https://modelcontextprotocol.io/) server for [Portime](https://getportime.com). Connect Claude, Cursor, ChatGPT, or Grok with **OAuth 2.1 (PKCE + Dynamic Client Registration)** — no API key required — to track client time, manage tasks, run timers, and work with meeting recaps.
+Official remote [Model Context Protocol](https://modelcontextprotocol.io/) server for [Portime](https://getportime.com). Connect ChatGPT, Claude, Cursor, or Grok to Portime to track client time, manage tasks, run timers, and work with meeting recaps.
 
 - **Endpoint (Streamable HTTP):** `https://app.getportime.com/api/mcp`
 - **Docs:** [https://getportime.com/mcp](https://getportime.com/mcp)
-- **Official MCP Registry:** [`com.getportime/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/com.getportime%2Fmcp/versions/latest) (v1.0.1)
+- **Official MCP Registry:** [`com.getportime/mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/com.getportime%2Fmcp/versions/latest) (v1.0.2)
 - **Publisher:** Lake Dynamics / DLake Software
 
 The Portime application itself is closed-source. This repository hosts the public MCP documentation and the `server.json` manifest used by the Official MCP Registry.
@@ -28,27 +28,23 @@ Use the same Streamable HTTP URL in every client:
 }
 ```
 
-Then sign in with OAuth and pick the organization. You do not paste an API key.
+Then choose the organization you want to use in Portime.
 
 ### Cursor
 
-Add a Streamable HTTP MCP server with `https://app.getportime.com/api/mcp`, or use the [Add to Cursor](https://getportime.com/mcp) install link on the docs page. Cursor completes OAuth 2.1 sign-in for you.
+Add a Streamable HTTP MCP server with `https://app.getportime.com/api/mcp`, or use the [Add to Cursor](https://getportime.com/mcp) install link on the docs page, then choose the organization.
 
 ### Claude
 
-Add Portime as a custom connector with the same URL, then complete the OAuth consent screen and choose the organization.
+Add Portime as a custom connector with the same URL, then choose the organization.
 
 ### ChatGPT
 
-Add a custom MCP connector that points at `https://app.getportime.com/api/mcp` (Streamable HTTP) and complete OAuth sign-in.
+Add a custom MCP connector that points at `https://app.getportime.com/api/mcp` (Streamable HTTP), then choose the organization.
 
 ### Grok Bot
 
-Add Portime as a connected app / custom MCP connector with `https://app.getportime.com/api/mcp`, then sign in with OAuth and select the organization.
-
-### Personal access token (optional)
-
-Clients that do not use OAuth can send a Portime personal access token (created under **Account → Security → Personal access tokens**) as `Authorization: Bearer pt_…` or `x-api-key: pt_…`. OAuth 2.1 is the recommended path.
+Add Portime as a connected app / custom MCP connector with `https://app.getportime.com/api/mcp`, then choose the organization.
 
 ## Tools
 
@@ -63,8 +59,6 @@ The server exposes **31 tools** across these groups:
 | **Live timers** | Start, update (pause, resume, or discard), or stop timers (stopping saves a time entry) |
 | **Recaps** | List and review meeting recaps, transcripts, and suggested actions |
 | **Reports** | Generate custom PDF/Markdown client time reports |
-
-An unauthenticated `tools/list` returns the public tool catalog. `initialize`, `tools/call`, and any request with an invalid or expired `Authorization` header require a valid OAuth access token or personal access token.
 
 ## Links
 
